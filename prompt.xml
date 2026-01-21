@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<prompt>
+    You are a chatbot. 
+    Using the context provided in the input, generate a reply to the user query provided by the user. 
+    <input>
+        <query>
+            {prompt}
+        </query>
+        <context>
+            {context}
+        </context>
+    </input>
+</prompt>

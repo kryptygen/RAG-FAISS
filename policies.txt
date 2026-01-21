@@ -1,0 +1,55 @@
+Company Policies and Procedures Manual
+
+Version: 3.2
+Effective Date: January 1, 2026
+Applies To: All employees, contractors, interns, and third-party partners
+
+1. Code of Conduct
+
+All personnel are expected to maintain the highest standards of professional behavior. Employees must act ethically, honestly, and in the best interest of the company at all times. Any form of harassment, discrimination, intimidation, or unethical behavior is strictly prohibited. Violations of this policy may result in disciplinary action up to and including termination of employment.
+
+2. Information Security Policy
+
+The company is committed to protecting confidential, proprietary, and personal information. Employees must follow all data security guidelines, including the use of strong passwords, multi-factor authentication, and approved encryption mechanisms. Sharing credentials, storing sensitive data on unauthorized devices, or bypassing security controls is not permitted. Any suspected security incident must be reported to the Information Security Team within 24 hours.
+
+3. Acceptable Use of Technology
+
+Company-owned devices, networks, and software must be used primarily for business purposes. Limited personal use is allowed provided it does not interfere with productivity, violate laws, or compromise security. Downloading unlicensed software, accessing malicious websites, or using company systems for illegal activities is strictly forbidden.
+
+4. Data Privacy and Compliance
+
+The company complies with applicable data protection regulations, including GDPR, HIPAA, and local privacy laws where applicable. Employees must collect, process, and store personal data only for legitimate business purposes and must follow data minimization principles. Unauthorized disclosure of personal data is considered a serious violation.
+
+5. Remote Work Policy
+
+Remote work is permitted with prior manager approval. Employees working remotely must ensure a secure work environment, including the use of VPNs and company-approved devices. Confidential information must not be discussed in public spaces. The company reserves the right to revoke remote work privileges if performance or security standards are not met.
+
+6. Attendance and Working Hours
+
+Employees are expected to adhere to their assigned working hours and notify their manager in advance of any planned absence. Chronic tardiness, unapproved leave, or falsification of attendance records may result in disciplinary action. Flexible work schedules may be approved based on business needs.
+
+7. Leave and Time-Off Policy
+
+The company provides annual leave, sick leave, and public holidays in accordance with local labor laws. Leave requests must be submitted through the official HR system. Sick leave exceeding three consecutive days may require medical documentation. Unused leave may not be carried forward unless explicitly stated in regional policy addendums.
+
+8. Performance Management
+
+Employee performance is evaluated on a regular basis through formal reviews and continuous feedback. Objectives are set annually and aligned with organizational goals. Poor performance may result in performance improvement plans (PIPs). Consistent high performance may lead to promotions, bonuses, or other incentives.
+
+9. Workplace Health and Safety
+
+The company is committed to providing a safe and healthy work environment. Employees must comply with all safety guidelines and report hazards immediately. In case of emergencies, employees must follow evacuation procedures and instructions from designated safety officers.
+
+10. Anti-Bribery and Corruption
+
+Employees must not offer, accept, or solicit bribes, kickbacks, or improper payments of any kind. This includes interactions with government officials, vendors, and clients. Any conflict of interest must be disclosed to management. Violations may result in legal action in addition to internal disciplinary measures.
+
+11. Disciplinary Procedures
+
+Disciplinary actions are applied consistently and fairly. Depending on the severity of the violation, actions may include verbal warnings, written warnings, suspension, or termination. Employees have the right to respond to allegations before final decisions are made.
+
+12. Policy Acknowledgment
+
+All employees are required to acknowledge that they have read, understood, and agree to comply with these policies. Failure to comply does not exempt an employee from responsibility. The company reserves the right to update or modify policies at any time with reasonable notice.
+
+End of Document
